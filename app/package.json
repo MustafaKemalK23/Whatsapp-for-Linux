@@ -1,0 +1,6 @@
+{
+  "name": "whatsapp-desktop",
+  "version": "1.0.0",
+  "description": "WhatsApp Desktop App (Chromium)",
+  "main": "index.js"
+}

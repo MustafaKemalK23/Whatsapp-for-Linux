@@ -1,0 +1,8 @@
+# Electron / Chromium runtime binaries (too large for GitHub)
+electron_runtime/
+*.zip
+
+# Node & OS files
+node_modules/
+.DS_Store
+*.log
