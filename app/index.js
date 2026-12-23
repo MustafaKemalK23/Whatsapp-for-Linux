@@ -3,10 +3,6 @@ const path = require('path');
 
 let mainWindow;
 
-// Disable hardware acceleration issues if any, keep native performance
-app.commandLine.appendSwitch('ignore-certificate-errors');
-app.commandLine.appendSwitch('allow-insecure-localhost');
-
 app.whenReady().then(() => {
     // Official Desktop Chrome User-Agent
     const customUserAgent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36";
